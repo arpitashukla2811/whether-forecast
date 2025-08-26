@@ -1,6 +1,6 @@
 import { WeatherData, ForecastData } from '../types/weather';
 
-const API_KEY = process.env.NEXT_PUBLIC_WEATHER_API_KEY || 'b069a24062779b2ce2d1847151f4cacb';
+const API_KEY = process.env.NEXT_PUBLIC_WEATHER_API_KEY;
 
 export const getWeatherIcon = (iconCode: string): string => {
   return `https://openweathermap.org/img/wn/${iconCode}@2x.png`;
